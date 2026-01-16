@@ -1,0 +1,13 @@
+disabled = false
+languageCode = "fr"
+languageName = "French"
+weight = 1
+title = "Formation Kubernetes"
+
+[params]
+displayName = "FR"
+isoCode = "fr"
+rtl = false
+dateFormat = "2 January 2006"
+secondaryLogo = "."
+description = "Formation au travail avec des clusters kubernetes"

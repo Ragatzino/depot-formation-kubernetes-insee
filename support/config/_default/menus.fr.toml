@@ -1,0 +1,45 @@
+[[main]]
+  name = "Support de formation"
+  pageRef = "formation"
+  pre = "bars"
+  weight = 20
+
+[[main]]
+  name = "CI/CD"
+  parent = "Support de formation"
+  pageRef = "formation/ci-cd"
+  weight = 1
+
+[[main]]
+  name = "Docker"
+  parent = "Support de formation"
+  pageRef = "formation/docker"
+  weight = 2
+[[main]]
+  name = "Premières ressources"
+  parent = "Support de formation"
+  pageRef = "formation/kubernetes-init"
+  weight = 3
+[[main]]
+  name = "Automatisation avec ARGOCD"
+  parent = "Support de formation"
+  pageRef = "formation/passage-en-production"
+  weight = 4
+[[main]]
+  name = "Automatisation avec ARGOCD"
+  parent = "Support de formation"
+  pageRef = "formation/passage-en-production"
+  weight = 5
+
+[[main]]
+  name = "Traitements avec argoworkflow"
+  parent = "Support de formation"
+  pageRef = "formation/argo-workflows-s3"
+  weight = 6
+
+
+[[main]]
+  identifier = "gitlabinsee-link"
+  pre = "gitlab"
+  url = "a-achanger"
+  weight = 40

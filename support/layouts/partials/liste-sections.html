@@ -1,0 +1,13 @@
+{{ $recentArticles := 50}}
+{{ $showMoreLinkDest := "/formation/" }}
+{{ if index .Site.Params.homepage "showRecentItems" }}
+  {{ $recentArticles = .Site.Params.homepage.showRecentItems }}
+{{ end }}
+
+
+<h2 class="mt-8 text-2xl font-extrabold mb-10">Parties de la formation</h2>
+
+
+<div id="CardViewProse" class="h-full ">
+  {{ partial "liste-sections/cardview.html" . }}
+</div>
